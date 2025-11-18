@@ -1,5 +1,29 @@
-Welcome to the MYRTUSDesigner wiki!
+# TOSCA Designer Wiki
 
-TOSCA, or Topology and Orchestration Specification for Cloud Applications, is a powerful OASIS standard for describing cloud applications. Think of it as a universal language for creating blueprints that define everything an application needs, from its software components to its hardware requirements. The core purpose of TOSCA is to make application deployments portable, automated, and easier to manage across different platforms, ultimately helping to prevent vendor lock-in. It's the key to making complex cloud-based applications simple and repeatable.
+Welcome to the TOSCA Designer project wiki. This wiki provides installation steps, usage examples, contributing guidelines, and developer documentation for the TOSCA Designer module for Modelio 5.4.1.
 
-  
+See the pages in this wiki for more details:
+
+- Installation
+- Usage
+- Contributing
+- Development
+
+---
+
+## About
+
+TOSCA Designer is an open-source module for Modelio 5.4.1 developed by the Softeam R&D Department as part of the MYRTUS Horizon Europe project.
+
+## Key Features
+
+- Supports TOSCA Standard v1.3
+- Graphical modeling of topology templates, node types, relationship types, policies, and requirements
+- Export to `.tosca` and experimental `.csar` files
+
+## Quick Links
+
+- [Installation](Installation.md)
+- [Usage](Usage.md)
+- [Contributing](Contributing.md)
+- [Development](Development.md)
