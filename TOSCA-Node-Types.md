@@ -4,7 +4,7 @@ This page documents the TOSCA node type definitions developed as part of the MYR
 
 ## Overview
 
-The MYRTUS node types are designed for edge computing and IoT scenarios, particularly focusing on containerized software deployments in distributed systems. These definitions provide a standardized way to model and orchestrate edge applications.
+The MYRTUS node types are designed for cloud-fog-edge computing and IoT scenarios, particularly focusing on containerized software deployments in distributed systems. These definitions provide a standardized way to model and orchestrate edge applications.
 
 ## Node Types
 
