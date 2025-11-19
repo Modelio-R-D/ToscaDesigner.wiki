@@ -120,8 +120,8 @@ node_types:
   eu.myrtus.MyrtusSWComponent:
     description: >
       Represents a MYRTUS software component deployed as a containerized application.
-      This node type is designed for edge computing scenarios where software modules
-      are packaged and deployed as Docker containers in distributed IoT environments.
+      This node type is designed for cloud-fog-edge computing scenarios where software modules
+      are packaged and deployed as Docker containers in distributed cloud-fog-edge environments.
     derived_from: tosca.nodes.SoftwareComponent
     metadata:
       targetNamespace: "eu.myrtus.nodetypes"
