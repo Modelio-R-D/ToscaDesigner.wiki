@@ -246,6 +246,18 @@ imports:
 
 2. Reference the types in your topology template as shown in the examples above.
 
+## Using the Types in Modelio TOSCA Designer
+
+The node types are available for TOSCA Designer as a model component, `MyrtusNodeTypes_2.0.00.ramc`, which will be attached to the upcoming v0.6.0 release on the [releases page](https://github.com/Modelio-R-D/ToscaDesigner/releases). It contains the five v2.0.0 types (`MyrtusCompute`, `MyrtusEdgeDevice`, `MyrtusNetwork`, `MyrtusAccelerator`, `MyrtusSWComponent`) in the `eu.myrtus` namespace, with their properties and requirements.
+
+To use it, open your project in Modelio 5.4.1 with TOSCA Designer 0.6.0 or later, deploy the `.ramc` (Configuration > Model components), then select one of the types as the Node Type of your node templates.
+
+![The MYRTUS node types in Modelio TOSCA Designer: the eu.myrtus package in the model browser, the five node types on a diagram, and the properties of MyrtusEdgeDevice](images/myrtus-node-types-tosca-designer.png)
+
+*The `eu.myrtus` package in Modelio, with the five node types and their properties. Below, the TOSCA properties of `MyrtusEdgeDevice`: description and parent type.*
+
+To rebuild the model component from `tosca-types/myrtus/node-types.yaml`, use [`tools/modelio/build_myrtus_node_types.py`](https://github.com/Modelio-R-D/ToscaDesigner/blob/main/tools/modelio/build_myrtus_node_types.py).
+
 ## Contributing to TOSCA Standardization
 
 These node types are being proposed for inclusion in TOSCA community standards. If you have suggestions or improvements:
