@@ -1,15 +1,8 @@
-# TOSCA Designer Wiki
+# Documentation
 
-Welcome to the TOSCA Designer project wiki. This wiki provides installation steps, usage examples, contributing guidelines, and developer documentation for the TOSCA Designer module for Modelio 5.4.1.
+Welcome to the TOSCA Designer documentation. These pages cover installation, usage, contribution guidelines, and developer notes for the Modelio 5.4.1 module.
 
-See the pages in this wiki for more details:
-
-- Installation
-- Usage
-- Contributing
-- Development
-
----
+New users: install the module ([Installation](Installation)), then follow the tutorial [Your first topology](Usage#your-first-topology), from an empty project to a CSAR file.
 
 ## About
 
@@ -17,13 +10,16 @@ TOSCA Designer is an open-source module for Modelio 5.4.1 developed by the Softe
 
 ## Key Features
 
-- Supports TOSCA Standard v1.3
+- Exports TOSCA Simple Profile 1.3 (default) or OASIS TOSCA 2.0, chosen per project
 - Graphical modeling of topology templates, node types, relationship types, policies, and requirements
-- Export to `.tosca` and experimental `.csar` files
+- Export to `.csar` packages and `.tosca` files, each generated file checked as YAML
+- Ready-made MYRTUS node types for the cloud-fog-edge continuum
+- Architectural audit of topologies
 
 ## Quick Links
 
-- [Installation](Installation.md)
-- [Usage](Usage.md)
-- [Contributing](Contributing.md)
-- [Development](Development.md)
+- [Installation](Installation)
+- [Usage](Usage), starting with the tutorial [Your first topology](Usage#your-first-topology)
+- [MYRTUS TOSCA node types](TOSCA-Node-Types)
+- [Contributing](Contributing)
+- [Development](Development)
