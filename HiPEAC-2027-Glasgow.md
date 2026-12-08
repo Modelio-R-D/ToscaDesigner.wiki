@@ -45,7 +45,7 @@ USB sticks with all the files will be available in the room.
 | 3 min | TOSCA and MYRTUS in a few words: describing the topology of an application across cloud, fog and edge |
 | 6 min | Video: a first topology in TOSCA Designer, from an empty project to a CSAR |
 | 14 min | Hands-on: build the same topology yourself (below) |
-| 4 min | Wrap-up: a real MYRTUS use case, the mobility topology |
+| 4 min | Wrap-up: a real MYRTUS use case, Safe Traffic Management |
 | 3 min | Questions |
 
 ## Hands-on: your first topology
@@ -77,9 +77,10 @@ You will not finish in 14 minutes? No problem: the video stays online, finish at
 
 **Expected result:** a `.csar` file (a zip) holding your topology in TOSCA YAML: open it and look inside.
 
-## Wrap-up: the mobility use case
+## Wrap-up: the Safe Traffic Management use case
 
-To close, we show the topology of a MYRTUS use case, smart-city traffic management, modelled with the same tool:
+To close, we show the topology of a MYRTUS use case, Safe Traffic Management, modelled with the same tool. Its
+README walks you through the model step by step, from the node types to the CSAR:
 [SafeTraffic model on GitHub](https://github.com/Modelio-R-D/SafeTraffic_TNO_02052025).
 
 ## Troubleshooting
