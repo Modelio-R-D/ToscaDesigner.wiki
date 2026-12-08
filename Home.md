@@ -2,6 +2,8 @@
 
 Welcome to the TOSCA Designer documentation. These pages cover installation, usage, contribution guidelines, and developer notes for the Modelio 5.4.1 module.
 
+**HiPEAC 2027, Glasgow (20 January 2027):** see the [hands-on page](HiPEAC-2027-Glasgow).
+
 New users: install the module ([Installation](Installation)), then follow the tutorial [Your first topology](Usage#your-first-topology), from an empty project to a CSAR file.
 
 ## About

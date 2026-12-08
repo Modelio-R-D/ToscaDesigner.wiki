@@ -1,0 +1,108 @@
+<p align="center">
+  <a href="https://www.hipeac.net/2027/glasgow/"><img src="images/hipeac.svg" alt="HiPEAC" height="70"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://myrtus-project.eu/"><img src="images/myrtus.png" alt="MYRTUS" height="70"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.docaposte.com/"><img src="images/docaposte.png" alt="Docaposte" height="70"></a>
+</p>
+
+# HiPEAC 2027, Glasgow: TOSCA Designer hands-on
+
+**20 January 2027** · Time and room: to be announced · Design part: 30 minutes, led by Alessandra Bagnato (Docaposte)
+
+Welcome! In this part of the MYRTUS session you model an application for the cloud-fog-edge continuum with **TOSCA Designer**, an
+open-source modelling tool developed in the [MYRTUS](https://myrtus-project.eu/) Horizon Europe project. You watch a
+short video, build the same small topology yourself from an empty project, and export it as a standard
+[OASIS TOSCA](https://www.oasis-open.org/committees/tosca/) package (CSAR). The next part of the MYRTUS session
+shows how such a package is deployed.
+
+## Before you come
+
+Please install everything **before the session**. The design part lasts 30 minutes: there is no time to install
+during it, and the conference Wi-Fi will not cope with everyone downloading at once. Installing takes about
+15 minutes.
+
+| | What | Download |
+| --- | --- | --- |
+| 1 | Modelio Open Source 5.4.1 | Windows: [Modelio-Open-Source-5.4.1_64.exe](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/Modelio-Open-Source-5.4.1_64.exe)<br>Debian, Ubuntu: [modelio-open-source-5.4.1_amd64.deb](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/modelio-open-source-5.4.1_amd64.deb)<br>Red Hat 8: [modelio-open-source-5.4.1.el8.x86_64.rpm](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/modelio-open-source-5.4.1.el8.x86_64.rpm) |
+| 2 | TOSCA Designer module | [ToscaDesigner_0.6.01.jmdac](https://github.com/Modelio-R-D/ToscaDesigner/releases/download/v0.6.1/ToscaDesigner_0.6.01.jmdac) |
+
+Then follow the [installation guide](Installation), steps 1 to 3: install Modelio, add TOSCA Designer to the
+modules catalog, and install it in a project. To check your setup, right-click a package in a project: the menu
+must show **TOSCA Designer**.
+
+> **macOS users:** there is no macOS version of Modelio 5.4.1. Come anyway: we will lend you one of our laptops,
+> ready to use. You can also use a Windows or Linux virtual machine.
+
+USB sticks with all the files will be available in the room.
+
+## Session outline
+
+30 minutes:
+
+| Time | What |
+| --- | --- |
+| 3 min | TOSCA and MYRTUS in a few words: describing the topology of an application across cloud, fog and edge |
+| 6 min | Video: a first topology in TOSCA Designer, from an empty project to a CSAR |
+| 14 min | Hands-on: build the same topology yourself (below) |
+| 4 min | Wrap-up: a real MYRTUS use case, the mobility topology |
+| 3 min | Questions |
+
+## Hands-on: your first topology
+
+Watch the video, then do the same on your laptop. Replay it as often as you need:
+
+https://github.com/user-attachments/assets/bb260c90-b201-4e4d-88f7-3a51afc81071
+
+*A first topology in TOSCA Designer, from an empty project to a CSAR (6 min).*
+
+The topology: an edge device (`edge_node`) connected to a server (`web_server`), which hosts a containerized
+application (`app`). In short:
+
+1. Create a project, and install TOSCA Designer in it (**Configuration > Modules...**).
+2. Right-click the root package: **TOSCA Designer > TOSCA Model**.
+3. Right-click the new package: **TOSCA Designer > Topology Template > Topology Template Diagram**.
+4. From the palette, add three **Node Templates**: `edge_node`, `web_server` and `app`.
+5. In the **TOSCA Properties** tab, give each one its **Node Type** (press Ctrl+Space to choose):
+   `MyrtusEdgeDevice`, `Compute` and `MyrtusSWComponent`.
+6. Draw two **Relationship Templates**: `app` → `web_server` (type `hostedOn`, name `app_host`), and
+   `edge_node` → `web_server` (type `connectsTo`).
+7. Add a **Property (Node Template)** to `app`: `docker_image`, value `myrtus/app:1.0`; and to `edge_node`:
+   `protocol`, value `MQTT`.
+8. Add a **Requirements** box in `app`, with a **Requirement** named `host`: node `web_server`, relationship
+   `app_host`.
+9. Export: right-click the TOSCA model package, then **TOSCA Designer > Export**, and save the `.csar` file.
+
+You will not finish in 14 minutes? No problem: the video stays online, finish at your own pace.
+
+**Expected result:** a `.csar` file (a zip) holding your topology in TOSCA YAML: open it and look inside.
+
+## Wrap-up: the mobility use case
+
+To close, we show the topology of a MYRTUS use case, smart-city traffic management, modelled with the same tool:
+[SafeTraffic model on GitHub](https://github.com/Modelio-R-D/SafeTraffic_TNO_02052025).
+
+## Troubleshooting
+
+- **No TOSCA Designer entry in the context menu:** in **Configuration > Modules...**, check that TOSCA Designer is
+  installed in the project and started.
+- **No Topology Template or Export entry:** these entries only appear on a TOSCA model package, not on an ordinary
+  package.
+- **Menus in French:** Modelio follows the language of your system. The labels are translated (**Modèle TOSCA**,
+  **Exporter**...), and the steps are the same.
+- **Wrong Modelio version:** TOSCA Designer needs Modelio **5.4.1**. Other versions do not load the module.
+
+## Learn more
+
+- [TOSCA Designer on GitHub](https://github.com/Modelio-R-D/ToscaDesigner): source code, issues and releases
+- [Documentation](Home): [installation](Installation), [usage and tutorial](Usage),
+  [MYRTUS TOSCA node types](TOSCA-Node-Types)
+- [MYRTUS project](https://myrtus-project.eu/)
+
+**Questions after the session?** Open an issue on [GitHub](https://github.com/Modelio-R-D/ToscaDesigner/issues).
+
+---
+
+<sub>TOSCA Designer is developed by the Softeam R&D department (Docaposte) in the MYRTUS project. MYRTUS has received
+funding from the European Union's Horizon Europe research and innovation programme under grant agreement
+No 101135183.</sub>
