@@ -16,6 +16,10 @@ short video, build the same small topology yourself from an empty project, and e
 [OASIS TOSCA](https://www.oasis-open.org/committees/tosca/) package (CSAR). The next part of the MYRTUS session
 shows how such a package is deployed.
 
+**Printable version:** everything on one document, to keep next to Modelio: the installation, the hands-on and
+the exercises ([PDF](https://raw.githubusercontent.com/wiki/Modelio-R-D/ToscaDesigner/files/HiPEAC-2027-Glasgow-TOSCA-Designer-handout.pdf)).
+Printed copies will be available in the room.
+
 ## Before you come
 
 Please install everything **before the session**. The design part lasts 30 minutes: there is no time to install
