@@ -72,16 +72,30 @@ application (`app`). In short:
 8. Add a **Requirements** box in `app`, with a **Requirement** named `host`: node `web_server`, relationship
    `app_host`.
 9. Export: right-click the TOSCA model package, then **TOSCA Designer > Export**, and save the `.csar` file.
+10. Look inside: the CSAR is a zip file. On Windows, copy it, rename the copy from `.csar` to `.zip`, right-click
+    it and choose **Extract All**. Open `_definitions/Topology_Template.tosca` in a text editor: it is your
+    topology, in TOSCA YAML. The other files in `_definitions` are the node types it uses.
 
 You will not finish in 14 minutes? No problem: the video stays online, finish at your own pace.
 
-**Expected result:** a `.csar` file (a zip) holding your topology in TOSCA YAML: open it and look inside.
+**Expected result:** in `Topology_Template.tosca`, your three node templates with their types, the values `MQTT`
+and `myrtus/app:1.0`, and the two relationships written as requirements (`app` hosted on `web_server`). The
+tutorial shows the whole expected file and what each file of the CSAR holds:
+[Look inside the CSAR](Usage#look-inside-the-csar).
+
+The detailed steps, with every click, are in the tutorial [Your first topology](Usage#your-first-topology).
 
 ## Wrap-up: the Safe Traffic Management use case
 
 To close, we show the topology of a MYRTUS use case, Safe Traffic Management, modelled with the same tool. Its
 README walks you through the model step by step, from the node types to the CSAR:
 [SafeTraffic model on GitHub](https://github.com/Modelio-R-D/SafeTraffic_TNO_02052025).
+
+**Going further (after the session, or if time allows):** download the model (**Code > Download ZIP**: no Git
+needed), and do the exercises of its
+[Try it yourself](https://github.com/Modelio-R-D/SafeTraffic_TNO_02052025#try-it-yourself) section: add a policy,
+move a service to another node, change a value, close a gap between the attack tree and the topology, audit the
+topology. Each exercise gives every step and the expected result.
 
 ## Troubleshooting
 
