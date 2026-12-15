@@ -19,7 +19,7 @@ shows how such a package is deployed.
 **Printable version:** the installation, the hands-on steps and the expected result on one page, to keep next to
 Modelio ([one-page PDF](https://raw.githubusercontent.com/wiki/Modelio-R-D/ToscaDesigner/files/HiPEAC-2027-Glasgow-TOSCA-Designer-one-page.pdf)).
 Printed copies will be available in the room. A detailed version, with every click and the exercises, is also
-available ([PDF, 10 pages](https://raw.githubusercontent.com/wiki/Modelio-R-D/ToscaDesigner/files/HiPEAC-2027-Glasgow-TOSCA-Designer-handout.pdf)).
+available ([PDF, 9 pages](https://raw.githubusercontent.com/wiki/Modelio-R-D/ToscaDesigner/files/HiPEAC-2027-Glasgow-TOSCA-Designer-handout.pdf)).
 
 ## Before you come
 
