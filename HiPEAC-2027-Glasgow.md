@@ -108,8 +108,6 @@ topology. Each exercise gives every step and the expected result.
   installed in the project and started.
 - **No Topology Template or Export entry:** these entries only appear on a TOSCA model package, not on an ordinary
   package.
-- **Menus in French:** Modelio follows the language of your system. The labels are translated (**Modèle TOSCA**,
-  **Exporter**...), and the steps are the same.
 - **Wrong Modelio version:** TOSCA Designer needs Modelio **5.4.1**. Other versions do not load the module.
 
 ## Learn more
