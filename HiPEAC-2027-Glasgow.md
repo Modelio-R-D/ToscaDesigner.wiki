@@ -29,7 +29,7 @@ during it, and the conference Wi-Fi will not cope with everyone downloading at o
 
 | | What | Download |
 | --- | --- | --- |
-| 1 | Modelio Open Source 5.4.1 | Windows: [Modelio-Open-Source-5.4.1_64.exe](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/Modelio-Open-Source-5.4.1_64.exe)<br>Debian, Ubuntu: [modelio-open-source-5.4.1_amd64.deb](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/modelio-open-source-5.4.1_amd64.deb)<br>Red Hat 8: [modelio-open-source-5.4.1.el8.x86_64.rpm](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/modelio-open-source-5.4.1.el8.x86_64.rpm) |
+| 1 | Modelio Open Source 5.4.1 | Windows: [Modelio-Open-Source-5.4.1_64.exe](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/Modelio-Open-Source-5.4.1_64.exe)<br>Ubuntu 22.04, Debian 11 or 12: [modelio-open-source-5.4.1_amd64.deb](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/modelio-open-source-5.4.1_amd64.deb)<br>Red Hat 8: [modelio-open-source-5.4.1.el8.x86_64.rpm](https://github.com/ModelioOpenSource/Modelio/releases/download/v5.4.1/modelio-open-source-5.4.1.el8.x86_64.rpm) |
 | 2 | TOSCA Designer module | [ToscaDesigner_0.6.02.jmdac](https://github.com/Modelio-R-D/ToscaDesigner/releases/download/v0.6.2/ToscaDesigner_0.6.02.jmdac) |
 
 Then follow the [installation guide](Installation), steps 1 to 3: install Modelio, add TOSCA Designer to the
@@ -38,6 +38,10 @@ must show **TOSCA Designer**.
 
 > **macOS users:** there is no macOS version of Modelio 5.4.1. Come anyway: we will lend you one of our laptops,
 > ready to use. You can also use a Windows or Linux virtual machine.
+
+> **Linux users:** the Modelio 5.4.1 `.deb` package needs `libwebkit2gtk-4.0-37`, which only **Ubuntu 22.04 LTS**
+> and **Debian 11 and 12** provide. It does not install on Ubuntu 24.04 or later, or on Debian 13. On those, use
+> an Ubuntu 22.04 virtual machine, or come anyway: we will lend you a laptop.
 
 USB sticks with all the files will be available in the room.
 
