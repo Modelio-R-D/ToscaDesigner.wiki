@@ -55,7 +55,10 @@ USB sticks with all the files will be available in the room.
 
 ## Hands-on: your first topology
 
-Watch the video, then do the same on your laptop. Replay it as often as you need:
+> **Follow the written tutorial: [Your first topology](Usage#your-first-topology).** It gives every click, with
+> pictures of what you should see along the way. Keep it open next to Modelio.
+
+The video shows the same steps in 6 minutes: watch it first for an overview, then follow the tutorial.
 
 https://github.com/user-attachments/assets/bb260c90-b201-4e4d-88f7-3a51afc81071
 
@@ -81,14 +84,12 @@ application (`app`). In short:
     it and choose **Extract All**. Open `_definitions/Topology_Template.tosca` in a text editor: it is your
     topology, in TOSCA YAML. The other files in `_definitions` are the node types it uses.
 
-You will not finish in 14 minutes? No problem: the video stays online, finish at your own pace.
+You will not finish in 14 minutes? No problem: the tutorial and the video stay online, finish at your own pace.
 
 **Expected result:** in `Topology_Template.tosca`, your three node templates with their types, the values `MQTT`
 and `myrtus/app:1.0`, and the two relationships written as requirements (`app` hosted on `web_server`). The
 tutorial shows the whole expected file and what each file of the CSAR holds:
 [Look inside the CSAR](Usage#look-inside-the-csar).
-
-The detailed steps, with every click, are in the tutorial [Your first topology](Usage#your-first-topology).
 
 ## Wrap-up: the Safe Traffic Management use case
 
